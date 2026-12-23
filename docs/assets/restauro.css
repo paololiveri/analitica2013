@@ -6,3 +6,34 @@ body{margin:0;background:#eee;font:13px/1.6 Arial,Helvetica,sans-serif;color:#33
 html,body{max-width:100%;} .restauro-form{pointer-events:none}.restauro-form .clear{clear:both}.restauro-form input:not([type=checkbox]):not([type=radio]),.restauro-form textarea{box-sizing:border-box;max-width:100%}.restauro-form label{display:block}.restauro-form label[for]{display:inline-block} .restauro-doc iframe{max-width:100%;box-sizing:border-box} @media(max-width:767px){.restauro-search{display:flex;flex-wrap:wrap;justify-content:flex-end;max-width:100%}.restauro-search input{max-width:155px}.restauro-search label{max-width:100%}#main table{width:100%!important;max-width:100%;overflow-wrap:anywhere}#main{min-width:0}#main img{max-width:100%;height:auto}#contentarea,#all,#back,#footer-outer{box-sizing:border-box;max-width:100%}#header>.menu{padding:0!important}#main h1{overflow-wrap:anywhere} }
 
 @media(max-width:767px){html,body{overflow-x:hidden}#bottom .box{min-width:0}#main{overflow-wrap:anywhere}#wrapper2,#main,#bottom{max-width:100%;box-sizing:border-box}}
+
+
+/* Restauro tipografico Beez5 */
+/* Font from Joomla 2.5.28, templates/beez5/fonts/ */
+
+@font-face {
+    font-family: 'Titillium Maps';
+    src: url('fonts/TitilliumMaps29L002.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+#logo .header1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    letter-spacing: 1px;
+    color: #555;
+}
+
+#nav h3,
+#main h1,
+#main h2,
+h3.js_heading {
+    font-family: 'Titillium Maps', Arial, sans-serif;
+    font-weight: normal;
+}
+
+.box h3 {
+    font-family: 'Titillium Maps', Arial, sans-serif;
+}
